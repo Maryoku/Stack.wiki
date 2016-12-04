@@ -1,5 +1,7 @@
-Welcome to the Stack wiki!
-http://www.sql.ru/forum/512888/bystraya-sortirovka-bez-ispolzovaniya-rekursii-a-ispolzuya-stek
-http://www.programmersforum.ru/showthread.php?t=131215
-http://forum.algolist.ru/algorithm-sort-search/1316-sortirovka-steka.html
-http://forum.codenet.ru/q50591/
+Лабораторная разделена на 5 частей, каждый пункт реализован в отдельном проекте.<br> Для каждого проекта создана wiki страница.
+
+1. Реализация стека на массиве.
+2. Реализация стека на связном списке.
+3. Замер рабочего времени стека для обоих реализаций.
+4. Сортировка стека, с замером времени работы для обоих реализаций.
+5. Нахождение в списке чисел ближайшего наибольшего справа, с использованием стека. Реализация со стеком на массиве.
